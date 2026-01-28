@@ -1,0 +1,5 @@
+git lfs install
+GIT_LFS_SKIP_SMUDGE=1 git clone https://huggingface.co/spaces/signsur4739379373/qwen-image-edit-rapid-aio-nsfw-v23cd SPACE
+git remote remove origin
+git remote add origin https://github.com/SEU_USER/REPO
+git push -u origin main
