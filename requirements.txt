@@ -1,0 +1,15 @@
+git+https://github.com/huggingface/diffusers.git
+transformers
+accelerate
+safetensors
+sentencepiece
+dashscope
+kernels
+torchvision
+peft
+torchao==0.11.0
+gradio>=4.0.0
+huggingface_hub
+torch>=2.0.0
+Pillow
+numpy
